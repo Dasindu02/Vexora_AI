@@ -12,11 +12,6 @@ function App() {
           <img src={logo} alt="Vexora AI Logo" className="brand-logo" />
         </div>
 
-        <div className="nav-links">
-          <a href="#home">Home</a>
-          <a href="#features">Features</a>
-          <a href="#about">About</a>
-        </div>
 
         <button className="nav-button">
           Get Started
